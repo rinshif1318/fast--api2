@@ -1,0 +1,14 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+html {
+  min-width: 320px;
+}
+
+button,
+input {
+  font-family: inherit;
+}
