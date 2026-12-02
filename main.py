@@ -1,2 +1,3 @@
-def greet():
-    return "Welcome To My Project" 
+
+def green():
+    return"Welcome To My Project"
