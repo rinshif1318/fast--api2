@@ -1,0 +1,258 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.app-container {
+  min-height: 100vh;
+  padding: 25px 20px;
+  background: linear-gradient(120deg, #657de9, #8143a4);
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 75px;
+  color: white;
+}
+
+.header h1 {
+  font-size: 36px;
+  font-weight: bold;
+}
+
+.refresh-btn {
+  padding: 12px 22px;
+  background: rgba(255,255,255,0.2);
+  border: 1px solid white;
+  border-radius: 14px;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.top-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+  gap: 15px;
+}
+
+.total {
+  background: white;
+  padding: 10px 16px;
+  border-radius: 30px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.search {
+  width: 38%;
+  padding: 13px 16px;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  outline: none;
+}
+
+.main-layout {
+  display: grid;
+  grid-template-columns: 4fr 1fr;
+  gap: 25px;
+  align-items: start;
+}
+
+.left-section {
+  display: flex;
+  flex-direction: column;
+  gap: 180px;
+}
+
+.form-card,
+.products-card,
+.side-card {
+  background: #fff;
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+}
+
+.form-card h2,
+.products-card h2 {
+  font-size: 21px;
+  margin-bottom: 20px;
+  color: #22232d;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.form-grid input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  font-size: 15px;
+  outline: none;
+}
+
+.form-grid input:focus,
+.search:focus {
+  border: 1px solid #7560e8;
+}
+
+.add-btn {
+  margin-top: 12px;
+  padding: 12px 20px;
+  background: linear-gradient(120deg, #7157eb, #8542c9);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  opacity: 0.85;
+}
+
+.message {
+  margin-top: 12px;
+  color: #5941a7;
+  font-weight: bold;
+}
+
+.products-card {
+  overflow: hidden;
+}
+
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+th {
+  padding: 16px;
+  color: #30303a;
+  font-size: 14px;
+  white-space: nowrap;
+  border-bottom: 2px solid #eee;
+}
+
+td {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.empty {
+  text-align: center;
+  padding: 25px;
+  color: #777;
+  font-size: 18px;
+  font-style: italic;
+}
+
+.delete-btn {
+  padding: 8px 12px;
+  background: #e74c3c;
+  border: none;
+  border-radius: 7px;
+  color: white;
+  cursor: pointer;
+}
+
+.side-card {
+  min-height: 410px;
+  text-align: center;
+  border-top: 4px solid #e9b94e;
+  padding: 30px 15px;
+}
+
+.side-card h2 {
+  color: #7162b2;
+  font-size: 25px;
+  line-height: 1.2;
+  margin-bottom: 15px;
+}
+
+.side-card p {
+  color: #666;
+  font-size: 17px;
+  line-height: 1.6;
+  font-style: italic;
+}
+
+.powered {
+  margin-top: 45px;
+  color: #999;
+  font-size: 13px;
+}
+
+.powered strong {
+  color: #d99a24;
+  font-size: 19px;
+  margin-left: 8px;
+}
+
+@media (max-width: 850px) {
+  .main-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .left-section {
+    gap: 35px;
+  }
+
+  .side-card {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .app-container {
+    padding: 15px;
+  }
+
+  .header {
+    margin-bottom: 35px;
+  }
+
+  .header h1 {
+    font-size: 25px;
+  }
+
+  .top-section {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search {
+    width: 100%;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-card,
+  .products-card {
+    padding: 18px;
+  }
+}
