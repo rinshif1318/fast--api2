@@ -239,7 +239,7 @@ function App() {
         </div>
 
         <aside className="side-card">
-          <h2>🟪 Track.<br />Manage.<br />Grow.</h2>
+          <h2>🟪 Fastapi.<br />Manage.<br />Grow.</h2>
 
           <p>
             Streamline your inventory with smart product
@@ -247,7 +247,7 @@ function App() {
           </p>
 
           <div className="powered">
-            POWERED BY <strong>TELUSKO</strong>
+            POWERED BY <strong>Rinshif</strong>
           </div>
         </aside>
 
